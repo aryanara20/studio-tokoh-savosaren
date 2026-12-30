@@ -1,0 +1,46 @@
+{
+  "skema": "savosaren.aset/1",
+  "jenis": "tokoh",
+  "id": "rara",
+  "nama": "Rara",
+  "peran": "Pelajar ceria",
+  "gender": "wanita",
+  "tag": ["pelajar", "kuncir", "muda", "wanita", "mungil"],
+  "versi": 1,
+  "terkunci": false,
+  "tubuh": { "tinggi": 0.87, "lebarBadan": 0.88, "ukuranKepala": 1.07, "panjangTorso": 0.94, "panjangLengan": 0.95, "panjangKaki": 0.95, "ukuranTangan": 0.92, "ukuranKaki": 0.92, "bahu": 0.92, "pinggul": 0.94, "perut": 0.90 },
+  "wajah": {
+    "bentuk": "tirus",
+    "kulit": "#f0c29a",
+    "rona": 0.92,
+    "kerutan": 0,
+    "pipi": 1.04, "dagu": 0.90, "hidung": 0.88,
+    "mata": { "ukuran": 1.12, "jarak": 0.081, "warna": "#462a1c" },
+    "alis": { "warna": "#281812", "tebal": 0.88 },
+    "mulut": { "warnaBibir": "#cc6460" },
+    "kumis": { "gaya": "tanpa", "warna": "#281812" },
+    "tahiLalat": [],
+    "kacamata": { "aktif": false, "bentuk": "bulat", "warna": "#a84438", "ukuran": 1, "tebal": 0.0044 }
+  },
+  "rambut": { "gaya": "kuncir", "warna": "#241914", "bros": "#d94e43" },
+  "kostum": {
+    "baju": { "jenis": "seragam-pelajar", "warna": "#f5f4f0", "warnaList": "#2f4e7c" },
+    "luaran": { "jenis": "rompi", "warna": "#2f4e7c", "warnaList": "#e2b04a" },
+    "bawahan": { "jenis": "rok-plisket", "warna": "#2b4269", "warnaMotif": "#3d5885", "warnaAksen": "#1e2e4a" },
+    "sepatu": { "jenis": "flat", "warna": "#212126", "warnaSol": "#141417", "warnaKausKaki": "#f5f4f0" },
+    "tas": { "aktif": true, "jenis": "ransel", "sisi": "kiri", "warna": "#d95645", "warnaTali": "#8f3227" },
+    "pita": { "aktif": true, "letak": "dada", "warna": "#c93b32" },
+    "leher": { "jenis": "tanpa", "warna": "#c93b32" },
+    "propertiKiri": "buku-catatan",
+    "propertiKanan": "tanpa"
+  },
+  "poseKustom": [],
+  "pose": "melambai",
+  "ekspresi": "tertawa",
+  "aturan": {
+    "ciriWajib": ["Postur mungil ceria dengan mata lebar", "Rambut kuncir belakang berayun dengan ikat merah", "Seragam putih + rompi biru tua + pita merah di dada", "Tas ransel merah dan buku catatan"],
+    "tidakBolehBerubah": ["wajah", "tubuh", "rambut"]
+  },
+  "riwayat": [{ "versi": 1, "catatan": "Desain awal Rara pelajar SMP dengan rambut kuncir berpegas" }],
+  "catatan": "Pelajar ceria yang rajin membantu di warung Bu Ratmi sepulang sekolah."
+}

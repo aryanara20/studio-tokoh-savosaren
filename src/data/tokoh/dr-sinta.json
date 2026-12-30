@@ -1,0 +1,46 @@
+{
+  "skema": "savosaren.aset/1",
+  "jenis": "tokoh",
+  "id": "dr-sinta",
+  "nama": "dr. Sinta",
+  "peran": "Dokter puskesmas",
+  "gender": "wanita",
+  "tag": ["dokter", "kesehatan", "sanggul", "wanita", "tinggi"],
+  "versi": 1,
+  "terkunci": true,
+  "tubuh": { "tinggi": 1.06, "lebarBadan": 0.93, "ukuranKepala": 0.97, "panjangTorso": 1.02, "panjangLengan": 1.02, "panjangKaki": 1.08, "ukuranTangan": 0.96, "ukuranKaki": 0.96, "bahu": 0.97, "pinggul": 1.02, "perut": 0.92 },
+  "wajah": {
+    "bentuk": "oval",
+    "kulit": "#e3b085",
+    "rona": 0.55,
+    "kerutan": 0.1,
+    "pipi": 0.96, "dagu": 0.96, "hidung": 0.96,
+    "mata": { "ukuran": 1.0, "jarak": 0.082, "warna": "#422719" },
+    "alis": { "warna": "#261812", "tebal": 1.0 },
+    "mulut": { "warnaBibir": "#b4534e" },
+    "kumis": { "gaya": "tanpa", "warna": "#261812" },
+    "tahiLalat": [],
+    "kacamata": { "aktif": true, "bentuk": "oval", "warna": "#c4963b", "ukuran": 0.98, "tebal": 0.004 }
+  },
+  "rambut": { "gaya": "sanggul", "warna": "#211814", "bros": "#e0b34c" },
+  "kostum": {
+    "baju": { "jenis": "jas-dokter", "warna": "#f4f6f8", "warnaList": "#d3dbe3" },
+    "luaran": { "jenis": "tanpa", "warna": "#f4f6f8", "warnaList": "#d3dbe3" },
+    "bawahan": { "jenis": "celana-panjang", "warna": "#23364f", "warnaMotif": "#344d6e", "warnaAksen": "#19273b" },
+    "sepatu": { "jenis": "pantofel", "warna": "#2c221d", "warnaSol": "#17110e", "warnaKausKaki": "#e6d8c3" },
+    "tas": { "aktif": false, "jenis": "selempang", "sisi": "kiri", "warna": "#382820", "warnaTali": "#241914" },
+    "pita": { "aktif": false, "letak": "dada", "warna": "#a5402f" },
+    "leher": { "jenis": "stetoskop", "warna": "#223447" },
+    "propertiKiri": "papan-jalan",
+    "propertiKanan": "tanpa"
+  },
+  "poseKustom": [],
+  "pose": "menunjuk",
+  "ekspresi": "percayaDiri",
+  "aturan": {
+    "ciriWajib": ["Postur tinggi semampai dengan wajah oval", "Rambut sanggul rapi bertusuk konde emas", "Kacamata oval tipis berwarna emas", "Jas dokter putih panjang + stetoskop di leher", "Papan jalan di tangan kiri"],
+    "tidakBolehBerubah": ["wajah", "tubuh", "rambut", "kostum"]
+  },
+  "riwayat": [{ "versi": 1, "catatan": "Desain resmi awal dr. Sinta dokter puskesmas" }],
+  "catatan": "Dokter umum puskesmas yang sabar menjelaskan obat dan pola makan ke warga."
+}

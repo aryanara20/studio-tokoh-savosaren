@@ -1,0 +1,46 @@
+{
+  "skema": "savosaren.aset/1",
+  "jenis": "tokoh",
+  "id": "bang-jaka",
+  "nama": "Bang Jaka",
+  "peran": "Driver ojol",
+  "gender": "pria",
+  "tag": ["ojol", "helm", "kurir", "pria", "tinggi"],
+  "versi": 1,
+  "terkunci": true,
+  "tubuh": { "tinggi": 1.09, "lebarBadan": 0.94, "ukuranKepala": 0.96, "panjangTorso": 1.03, "panjangLengan": 1.05, "panjangKaki": 1.08, "ukuranTangan": 1.02, "ukuranKaki": 1.06, "bahu": 1.10, "pinggul": 0.94, "perut": 0.92 },
+  "wajah": {
+    "bentuk": "tegas",
+    "kulit": "#b87a50",
+    "rona": 0.28,
+    "kerutan": 0.1,
+    "pipi": 0.92, "dagu": 1.12, "hidung": 1.12,
+    "mata": { "ukuran": 0.94, "jarak": 0.083, "warna": "#2f1d14" },
+    "alis": { "warna": "#1c130f", "tebal": 1.25 },
+    "mulut": { "warnaBibir": "#8e4d41" },
+    "kumis": { "gaya": "tanpa", "warna": "#1c130f" },
+    "tahiLalat": [],
+    "kacamata": { "aktif": false, "bentuk": "hitam", "warna": "#1c2026", "ukuran": 1, "tebal": 0.005 }
+  },
+  "rambut": { "gaya": "helm", "warna": "#1c7a49", "bros": "#1d232a" },
+  "kostum": {
+    "baju": { "jenis": "kaos", "warna": "#2a2f36", "warnaList": "#404852" },
+    "luaran": { "jenis": "jaket-ojol", "warna": "#1c7a49", "warnaList": "#d9e8dd" },
+    "bawahan": { "jenis": "celana-panjang", "warna": "#2a3548", "warnaMotif": "#3b4860", "warnaAksen": "#1f2735" },
+    "sepatu": { "jenis": "sneakers", "warna": "#272b33", "warnaSol": "#e5e3dc", "warnaKausKaki": "#333740" },
+    "tas": { "aktif": true, "jenis": "ransel", "sisi": "kanan", "warna": "#22272e", "warnaTali": "#18854d" },
+    "pita": { "aktif": false, "letak": "dada", "warna": "#a5402f" },
+    "leher": { "jenis": "tanpa", "warna": "#22272e" },
+    "propertiKiri": "tanpa",
+    "propertiKanan": "hp"
+  },
+  "poseKustom": [],
+  "pose": "percayaDiri",
+  "ekspresi": "percayaDiri",
+  "aturan": {
+    "ciriWajib": ["Postur tinggi ramping bahu tegap", "Helm hijau-putih orisinal dengan visor terangkat", "Jaket hijau bertanda garis reflektif terang (tanpa logo merek)", "Tas ransel hitam dan ponsel di tangan kanan"],
+    "tidakBolehBerubah": ["wajah", "tubuh", "rambut", "kostum"]
+  },
+  "riwayat": [{ "versi": 1, "catatan": "Desain resmi awal Bang Jaka driver ojol orisinal" }],
+  "catatan": "Driver ojol andalan yang hafal semua jalan tikus kota. Gesit, ramah, selalu siap kirim pesanan."
+}

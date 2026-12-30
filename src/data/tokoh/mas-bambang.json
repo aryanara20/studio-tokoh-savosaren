@@ -1,0 +1,46 @@
+{
+  "skema": "savosaren.aset/1",
+  "jenis": "tokoh",
+  "id": "mas-bambang",
+  "nama": "Mas Bambang",
+  "peran": "Penjual bakso",
+  "gender": "pria",
+  "tag": ["kuliner", "bakso", "peci", "pria", "gempal"],
+  "versi": 1,
+  "terkunci": true,
+  "tubuh": { "tinggi": 1.02, "lebarBadan": 1.14, "ukuranKepala": 0.98, "panjangTorso": 1.04, "panjangLengan": 1.02, "panjangKaki": 0.98, "ukuranTangan": 1.06, "ukuranKaki": 1.06, "bahu": 1.08, "pinggul": 1.06, "perut": 1.24 },
+  "wajah": {
+    "bentuk": "bulat",
+    "kulit": "#bf8156",
+    "rona": 0.45,
+    "kerutan": 0.25,
+    "pipi": 1.12, "dagu": 1.08, "hidung": 1.18,
+    "mata": { "ukuran": 0.92, "jarak": 0.084, "warna": "#382115" },
+    "alis": { "warna": "#211510", "tebal": 1.35 },
+    "mulut": { "warnaBibir": "#944e43" },
+    "kumis": { "gaya": "tipis", "warna": "#211510" },
+    "tahiLalat": [{ "x": -0.095, "y": 0.145, "r": 0.0058 }],
+    "kacamata": { "aktif": false, "bentuk": "bulat", "warna": "#2b2420", "ukuran": 1, "tebal": 0.0052 }
+  },
+  "rambut": { "gaya": "peci", "warna": "#1b1d24", "bros": "#d9a93c" },
+  "kostum": {
+    "baju": { "jenis": "kaos", "warna": "#9b2f28", "warnaList": "#f0c975" },
+    "luaran": { "jenis": "celemek", "warna": "#294664", "warnaList": "#e0b14e" },
+    "bawahan": { "jenis": "celana-panjang", "warna": "#32353d", "warnaMotif": "#555863", "warnaAksen": "#202229" },
+    "sepatu": { "jenis": "sandal-jepit", "warna": "#1f6a8c", "warnaSol": "#2d353b", "warnaKausKaki": "#bf8156" },
+    "tas": { "aktif": false, "jenis": "selempang", "sisi": "kanan", "warna": "#6e472b", "warnaTali": "#3c2617" },
+    "pita": { "aktif": false, "letak": "dada", "warna": "#a5402f" },
+    "leher": { "jenis": "handuk", "warna": "#f2e7d0" },
+    "propertiKiri": "mangkuk-bakso",
+    "propertiKanan": "sendok-sayur"
+  },
+  "poseKustom": [],
+  "pose": "siapKerja",
+  "ekspresi": "senang",
+  "aturan": {
+    "ciriWajib": ["Postur agak gempal ramah dengan perut bulat", "Peci hitam list emas", "Kumis tipis hitam dan handuk krem di leher", "Kaos merah marun dengan celemek biru tua", "Centong kuah di tangan kanan dan mangkuk bakso di tangan kiri"],
+    "tidakBolehBerubah": ["wajah", "tubuh", "rambut", "kostum"]
+  },
+  "riwayat": [{ "versi": 1, "catatan": "Desain resmi awal Mas Bambang penjual bakso keliling" }],
+  "catatan": "Penjual bakso keliling langganan kampung. Murah senyum, suara lantang, suka kasih bonus tetelan."
+}

@@ -1,0 +1,46 @@
+{
+  "skema": "savosaren.aset/1",
+  "jenis": "tokoh",
+  "id": "mbah-darmo",
+  "nama": "Mbah Darmo",
+  "peran": "Sesepuh kampung",
+  "gender": "pria",
+  "tag": ["kakek", "blangkon", "sarung", "jawa", "senior"],
+  "versi": 1,
+  "terkunci": true,
+  "tubuh": { "tinggi": 0.91, "lebarBadan": 0.94, "ukuranKepala": 1.02, "panjangTorso": 0.94, "panjangLengan": 0.98, "panjangKaki": 0.92, "ukuranTangan": 0.98, "ukuranKaki": 0.98, "bahu": 0.94, "pinggul": 0.96, "perut": 1.04 },
+  "wajah": {
+    "bentuk": "oval",
+    "kulit": "#b8825a",
+    "rona": 0.22,
+    "kerutan": 0.95,
+    "pipi": 0.92, "dagu": 0.98, "hidung": 1.14,
+    "mata": { "ukuran": 0.88, "jarak": 0.083, "warna": "#38261a" },
+    "alis": { "warna": "#d2cec8", "tebal": 1.35 },
+    "mulut": { "warnaBibir": "#8e584c" },
+    "kumis": { "gaya": "jenggot-kakek", "warna": "#d9d6d0" },
+    "tahiLalat": [],
+    "kacamata": { "aktif": true, "bentuk": "bulat", "warna": "#a8833e", "ukuran": 0.94, "tebal": 0.004 }
+  },
+  "rambut": { "gaya": "blangkon", "warna": "#5c331c", "bros": "#e2bd78" },
+  "kostum": {
+    "baju": { "jenis": "kemeja-batik", "warna": "#63351d", "warnaList": "#e3ba70" },
+    "luaran": { "jenis": "tanpa", "warna": "#63351d", "warnaList": "#e3ba70" },
+    "bawahan": { "jenis": "sarung-kotak", "warna": "#2a4a3c", "warnaMotif": "#d4b679", "warnaAksen": "#8c3525" },
+    "sepatu": { "jenis": "sandal-jepit", "warna": "#523320", "warnaSol": "#2b1b11", "warnaKausKaki": "#b8825a" },
+    "tas": { "aktif": false, "jenis": "selempang", "sisi": "kiri", "warna": "#5c3822", "warnaTali": "#382113" },
+    "pita": { "aktif": false, "letak": "dada", "warna": "#a5402f" },
+    "leher": { "jenis": "syal", "warna": "#c9a76a" },
+    "propertiKiri": "tanpa",
+    "propertiKanan": "tongkat-kayu"
+  },
+  "poseKustom": [],
+  "pose": "santai",
+  "ekspresi": "senang",
+  "aturan": {
+    "ciriWajib": ["Postur pendek agak bungkuk ramah dengan kerutan wajah", "Blangkon batik parang cokelat sogan", "Alis, kumis, dan jenggot putih keperakan", "Kemeja batik cokelat + sarung tenun kotak hijau", "Tongkat kayu lengkung di tangan kanan"],
+    "tidakBolehBerubah": ["wajah", "tubuh", "rambut", "kostum"]
+  },
+  "riwayat": [{ "versi": 1, "catatan": "Desain resmi awal Mbah Darmo sesepuh kampung" }],
+  "catatan": "Sesepuh kampung yang suka bercerita sejarah desa sambil minum teh tubruk di beranda."
+}

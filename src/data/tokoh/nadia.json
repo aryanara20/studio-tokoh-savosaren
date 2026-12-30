@@ -1,0 +1,46 @@
+{
+  "skema": "savosaren.aset/1",
+  "jenis": "tokoh",
+  "id": "nadia",
+  "nama": "Nadia",
+  "peran": "Mahasiswi kreatif",
+  "gender": "wanita",
+  "tag": ["kampus", "pashmina", "hijab", "wanita", "ramping"],
+  "versi": 1,
+  "terkunci": true,
+  "tubuh": { "tinggi": 0.98, "lebarBadan": 0.90, "ukuranKepala": 1.0, "panjangTorso": 0.98, "panjangLengan": 0.98, "panjangKaki": 1.04, "ukuranTangan": 0.94, "ukuranKaki": 0.94, "bahu": 0.94, "pinggul": 0.98, "perut": 0.90 },
+  "wajah": {
+    "bentuk": "oval",
+    "kulit": "#e9b990",
+    "rona": 0.72,
+    "kerutan": 0,
+    "pipi": 0.96, "dagu": 0.94, "hidung": 0.95,
+    "mata": { "ukuran": 1.06, "jarak": 0.082, "warna": "#4b2c1d" },
+    "alis": { "warna": "#301d15", "tebal": 0.95 },
+    "mulut": { "warnaBibir": "#be5d56" },
+    "kumis": { "gaya": "tanpa", "warna": "#301d15" },
+    "tahiLalat": [],
+    "kacamata": { "aktif": true, "bentuk": "kotak", "warna": "#29221f", "ukuran": 1.02, "tebal": 0.0044 }
+  },
+  "rambut": { "gaya": "hijab-pashmina", "warna": "#7f9682", "bros": "#cfd4da" },
+  "kostum": {
+    "baju": { "jenis": "blus-panjang", "warna": "#f5efe2", "warnaList": "#dfd2bc" },
+    "luaran": { "jenis": "blazer", "warna": "#c59e72", "warnaList": "#8c6742" },
+    "bawahan": { "jenis": "rok-plisket", "warna": "#5c4033", "warnaMotif": "#785544", "warnaAksen": "#3e2a20" },
+    "sepatu": { "jenis": "sneakers", "warna": "#f0eadf", "warnaSol": "#b8a895", "warnaKausKaki": "#f5efe2" },
+    "tas": { "aktif": true, "jenis": "ransel", "sisi": "kiri", "warna": "#7a4a35", "warnaTali": "#4d2c1e" },
+    "pita": { "aktif": false, "letak": "dada", "warna": "#a5402f" },
+    "leher": { "jenis": "tanpa", "warna": "#f3ead8" },
+    "propertiKiri": "buku-catatan",
+    "propertiKanan": "kopi-gelas"
+  },
+  "poseKustom": [],
+  "pose": "melambai",
+  "ekspresi": "senang",
+  "aturan": {
+    "ciriWajib": ["Postur ramping muda dengan wajah oval", "Hijab pashmina hijau sage jatuh asimetris + bros perak", "Kacamata kotak tipis gelap", "Blazer cokelat susu + rok plisket cokelat tua", "Tas ransel dan buku catatan di tangan kiri"],
+    "tidakBolehBerubah": ["wajah", "tubuh", "rambut", "kostum"]
+  },
+  "riwayat": [{ "versi": 1, "catatan": "Desain resmi awal Nadia mahasiswi desain" }],
+  "catatan": "Mahasiswi DKV yang selalu bawa buku sketsa dan es kopi susu ke mana-mana."
+}

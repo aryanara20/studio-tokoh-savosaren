@@ -1,0 +1,46 @@
+{
+  "skema": "savosaren.aset/1",
+  "jenis": "tokoh",
+  "id": "pak-karto",
+  "nama": "Pak Karto",
+  "peran": "Petani sawah",
+  "gender": "pria",
+  "tag": ["petani", "desa", "caping", "pria", "senior"],
+  "versi": 1,
+  "terkunci": true,
+  "tubuh": { "tinggi": 0.96, "lebarBadan": 1.03, "ukuranKepala": 0.98, "panjangTorso": 1.01, "panjangLengan": 1.02, "panjangKaki": 0.95, "ukuranTangan": 1.08, "ukuranKaki": 1.06, "bahu": 1.12, "pinggul": 0.98, "perut": 0.98 },
+  "wajah": {
+    "bentuk": "tegas",
+    "kulit": "#8c5636",
+    "rona": 0.2,
+    "kerutan": 0.65,
+    "pipi": 0.95, "dagu": 1.08, "hidung": 1.16,
+    "mata": { "ukuran": 0.9, "jarak": 0.084, "warna": "#2b1910" },
+    "alis": { "warna": "#2a2422", "tebal": 1.45 },
+    "mulut": { "warnaBibir": "#733e33" },
+    "kumis": { "gaya": "tebal", "warna": "#38322f" },
+    "tahiLalat": [],
+    "kacamata": { "aktif": false, "bentuk": "bulat", "warna": "#5c3b28", "ukuran": 1, "tebal": 0.0052 }
+  },
+  "rambut": { "gaya": "caping", "warna": "#cfa664", "bros": "#785024" },
+  "kostum": {
+    "baju": { "jenis": "baju-petani", "warna": "#3e5940", "warnaList": "#c4b08a" },
+    "luaran": { "jenis": "tanpa", "warna": "#3e5940", "warnaList": "#c4b08a" },
+    "bawahan": { "jenis": "celana-pendek", "warna": "#2a2b2e", "warnaMotif": "#3d4045", "warnaAksen": "#1b1c1f" },
+    "sepatu": { "jenis": "sepatu-bot", "warna": "#3d332a", "warnaSol": "#1f1a15", "warnaKausKaki": "#8c5636" },
+    "tas": { "aktif": false, "jenis": "selempang", "sisi": "kiri", "warna": "#6b4a2f", "warnaTali": "#452e1b" },
+    "pita": { "aktif": false, "letak": "dada", "warna": "#a5402f" },
+    "leher": { "jenis": "handuk", "warna": "#c95b3c" },
+    "propertiKiri": "tanpa",
+    "propertiKanan": "sabit"
+  },
+  "poseKustom": [],
+  "pose": "santai",
+  "ekspresi": "senang",
+  "aturan": {
+    "ciriWajib": ["Kulit cokelat gelap terbakar matahari dengan kerutan dan kumis tebal", "Caping anyaman bambu bertali dagu", "Baju petani hijau tua lengan 3/4 + handuk merah bata di leher", "Celana pendek gelap dan sepatu bot sawah"],
+    "tidakBolehBerubah": ["wajah", "tubuh", "rambut", "kostum"]
+  },
+  "riwayat": [{ "versi": 1, "catatan": "Desain resmi awal Pak Karto petani desa" }],
+  "catatan": "Petani padi senior yang rajin bangun subuh. Bijaksana, tenang, pekerja keras."
+}

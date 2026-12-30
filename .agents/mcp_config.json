@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "savosaren": {
+      "command": "node",
+      "args": [
+        "mcp/server.mjs"
+      ]
+    }
+  }
+}

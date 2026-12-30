@@ -1,0 +1,43 @@
+{
+  "skema": "savosaren.aset/1",
+  "jenis": "tokoh",
+  "id": "bu-ratmi",
+  "nama": "Bu Ratmi",
+  "peran": "Ibu warung",
+  "tag": ["warung", "hijab", "ibu"],
+  "versi": 3,
+  "terkunci": false,
+  "tubuh": { "tinggi": 1, "lebarBadan": 1.04, "ukuranKepala": 1, "panjangTorso": 1, "panjangLengan": 1, "panjangKaki": 1, "ukuranTangan": 1, "ukuranKaki": 1 },
+  "wajah": {
+    "kulit": "#dba277",
+    "rona": 0.8,
+    "pipi": 1.05, "dagu": 1, "hidung": 1,
+    "mata": { "ukuran": 1, "jarak": 0.083, "warna": "#5b3320" },
+    "alis": { "warna": "#3a2118", "tebal": 1 },
+    "mulut": { "warnaBibir": "#a34a40" },
+    "tahiLalat": [{ "x": 0.079, "y": 0.083, "r": 0.0062 }],
+    "kacamata": { "bentuk": "bulat", "warna": "#7a3b1d", "ukuran": 1, "tebal": 0.0052 }
+  },
+  "rambut": { "gaya": "hijab-segiempat", "warna": "#efdcba", "bros": "#d8a23a" },
+  "kostum": {
+    "baju": { "jenis": "blus-panjang", "warna": "#1f8580", "warnaList": "#f0c667" },
+    "luaran": { "jenis": "celemek", "warna": "#e39a2d", "warnaList": "#8f3f1f" },
+    "bawahan": { "jenis": "rok-batik-kawung", "warna": "#57301f", "warnaMotif": "#ecc98f", "warnaAksen": "#b9672f" },
+    "sepatu": { "jenis": "flat", "warna": "#a2482d", "warnaSol": "#4a2a1c", "warnaKausKaki": "#f3e6cf" },
+    "tas": { "aktif": true, "sisi": "kiri", "warna": "#e0a02f", "warnaTali": "#8a4526" },
+    "pita": { "aktif": true, "letak": "dada", "warna": "#a5402f" }
+  },
+  "poseKustom": [],
+  "pose": "santai",
+  "ekspresi": "senang",
+  "aturan": {
+    "ciriWajib": ["Hijab krem dengan bros emas di sisi kiri", "Kacamata bulat cokelat", "Tahi lalat di kiri bawah bibir", "Celemek kuning kunyit bersaku, ada buku catatan"],
+    "tidakBolehBerubah": ["wajah", "tubuh", "rambut", "kostum"]
+  },
+  "riwayat": [
+    { "versi": 1, "catatan": "Desain awal" },
+    { "versi": 2, "catatan": "Hijab dijahit ulang sebagai kain simulasi: menutup bahu, lilitan di bawah dagu, tepi berjahit. Ciput tidak lagi terlihat." },
+    { "versi": 3, "catatan": "Tambah tas selempang dan pita. Wajah, proporsi, dan hijab tetap." }
+  ],
+  "catatan": "Pemilik warung nasi. Ramah, cekatan, sedikit cerewet."
+}

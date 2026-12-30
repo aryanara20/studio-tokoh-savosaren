@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Studio Tokoh SAVOSAREN</title>
+<meta name="claude:search" content="Studio karakter 3D berbahasa Indonesia dengan perpustakaan multi-tokoh, fisika kain hijab PBD & rambut SDF natural, kustomisasi postur multi-gender, Atur Sendi 3D, Kunci Desain, Buku Tokoh, Pakai di Naskah lokal, serta ekspor GLB, PNG transparan, dan resep JSON.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f1410">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f1410'/%3E%3Ccircle cx='16' cy='12' r='6' fill='%23e2b04a'/%3E%3Cpath d='M5 28a11 9 0 0 1 22 0z' fill='%23e2b04a'/%3E%3C/svg%3E">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>Studio Tokoh <b>SAVOSAREN</b></h1>
+    <p id="tokoh-aktif"><strong></strong><span></span></p>
+    <p id="info" role="status"></p>
+    <div id="berkas">
+      <button type="button" id="btn-pustaka" aria-expanded="false" aria-controls="pustaka">Tokoh</button>
+      <button type="button" id="ubah" aria-expanded="false" aria-controls="panel">Ubah</button>
+      <button type="button" id="naskah">Naskah</button>
+      <button type="button" id="buka">Buka<span class="resep"> resep</span></button>
+      <button type="button" id="unduh"><span class="resep">Unduh </span>Resep</button>
+      <button type="button" id="unduh-png"><span class="resep">Unduh </span>PNG</button>
+      <button type="button" id="unduh-glb"><span class="resep">Unduh </span>GLB</button>
+      <button type="button" id="simpan">Simpan</button>
+      <input type="file" id="pilih-berkas" accept=".json,application/json" hidden>
+    </div>
+  </header>
+  <aside id="pustaka" aria-label="Perpustakaan Tokoh"></aside>
+  <main id="panggung">
+    <canvas id="kanvas" aria-label="Tampilan 3D tokoh. Seret untuk memutar, cubit atau gulir untuk memperbesar."></canvas>
+    <div id="muat" role="status">Menyiapkan Studio Tokoh SAVOSAREN…</div>
+    <nav id="sudut" aria-label="Sudut kamera"></nav>
+    <nav id="alat" aria-label="Alat tampilan"></nav>
+  </main>
+  <aside id="panel" aria-label="Kustomisasi">
+    <div id="tab" role="tablist"></div>
+    <div id="isi" role="tabpanel"></div>
+  </aside>
+  <footer>
+    <section aria-label="Pose"><h2>Pose</h2><div class="strip" id="strip-pose"></div></section>
+    <section aria-label="Ekspresi"><h2>Ekspresi</h2><div class="strip" id="strip-ekspresi"></div></section>
+    <div id="putar">
+      <button id="main" type="button"></button>
+      <label for="laju">Kecepatan <output id="laju-nilai">1x</output></label>
+      <input id="laju" type="range" min="0.25" max="2" step="0.25" value="1">
+    </div>
+  </footer>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
